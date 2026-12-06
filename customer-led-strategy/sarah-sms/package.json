@@ -1,0 +1,15 @@
+{
+  "name": "sarah-sms",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sarah, a local SMS contact centre prototype for Salesforce Field Service appointments.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node cli.js",
+    "test": "node --test"
+  }
+}
